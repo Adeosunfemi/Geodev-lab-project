@@ -1,0 +1,4 @@
+filename,status,message
+invalid_dem.txt,Failed,'month-03\week-13\test_inputs\invalid_dem.txt' not recognized as being in a supported file format.
+n07_e003_1arc_v3 (1).tif,Success,Processed successfully
+n07_e004_1arc_v3.tif,Failed,Input shapes do not overlap raster.

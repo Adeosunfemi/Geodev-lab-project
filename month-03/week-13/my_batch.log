@@ -1,0 +1,4 @@
+2026-12-06 18:29:44,017 - INFO - GDAL signalled an error: err_no=4, msg="`month-03\\week-13\\test_inputs\\invalid_dem.txt' not recognized as being in a supported file format."
+2026-12-06 18:29:44,017 - ERROR - FAILED: invalid_dem.txt - 'month-03\week-13\test_inputs\invalid_dem.txt' not recognized as being in a supported file format.
+2026-12-06 18:29:47,421 - INFO - SUCCESS: n07_e003_1arc_v3 (1).tif -> data\processed\week13_dem_batch\n07_e003_1arc_v3_clipped.tif
+2026-12-06 18:29:50,581 - ERROR - FAILED: n07_e004_1arc_v3.tif - Input shapes do not overlap raster.

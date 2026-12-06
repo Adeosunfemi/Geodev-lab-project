@@ -39,3 +39,5 @@ This month helped me understand how Python can be used to organise, process and 
 - **Week 11: Coordinate Reference Systems and Spatial Operations in Code.** Reprojected my layers to EPSG:32631, calculated polygon areas, counted points within buffer polygons, and measured nearest distances to waterway buffers.[View Week 11 README](month-03/week-11/README.md)
 
 - **Week 12: Raster Analysis and Terrain Slope.** Inspected a DEM, calculated terrain slope in degrees, clipped the slope raster to Ibadan North, and calculated mean slope for the 12 wards. [View Week 12 README](month-03/week-12/README.md)
+
+- **Week 13: Batch Processing and Automation.** Developed a Python batch-processing script (`my_batch.py`) to reproject DEM tiles to EPSG:32631, clip them to the Ibadan North LGA boundary, and generate processing logs and CSV summaries with error handling. [View Week 13 README](month-03/week-13/README.md)

@@ -1,0 +1,1 @@
+This is a deliberately broken DEM file for testing.
